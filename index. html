@@ -1,1 +1,13 @@
-HTML CODE 
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My First HTML Project</title>
+</head>
+<body>
+
+    <h1>My First HTML Project</h1>
+
+    <p>Hello! This is my first HTML project.</p>
+
+</body>
+</html>
